@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="description" content="أعمال الكنزي للهندسة والإنشاءات — مقاولات، تصميم خرط معمارية وإنشائية، حساب كميات، واستشارات هندسية. مشاريع في الخرطوم وود مدني وسنار.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b2a3c'/%3E%3Cpath d='M18 50V22l10-6v34M28 50V28l12-6v28M40 50V34l8-4v20' stroke='%23c9a24b' stroke-width='4' fill='none' stroke-linejoin='round'/%3E%3C/svg%3E">
+<title>أعمال الكنزي للهندسة والإنشاءات — نسخة تجريبية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&family=Noto+Kufi+Arabic:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0b2a3c; --navy2:#0e3a52; --teal:#0e7c86; --teal-soft:#e3f2f3;
+  --gold:#c9a24b; --gold-soft:#f4ead2; --bg:#f7f5f0; --surface:#ffffff;
+  --ink:#17242c; --muted:#5d6d76; --line:#e3ded2;
+  --shadow:0 18px 45px rgba(11,42,60,.14); --radius:20px;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:'Almarai',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.8}
+h1,h2,h3,.brand-name{font-family:'Noto Kufi Arabic','Almarai',sans-serif;line-height:1.55}
+a{color:inherit;text-decoration:none}
+img,svg{display:block;max-width:100%}
+.wrap{max-width:1140px;margin-inline:auto;padding-inline:20px}
+.demo-bar{background:var(--gold);color:#2c2107;text-align:center;font-weight:800;font-size:.92rem;padding:7px 16px}
+header{position:sticky;top:0;z-index:50;background:rgba(247,245,240,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-in{display:flex;align-items:center;gap:18px;padding-block:12px}
+.brand{display:flex;align-items:center;gap:12px;margin-inline-end:auto}
+.brand-mark{width:50px;height:50px;border-radius:14px;background:var(--navy);display:grid;place-items:center;flex:none}
+.brand-name{font-weight:800;font-size:1.02rem;color:var(--navy)}
+.brand-sub{font-size:.78rem;color:var(--muted);letter-spacing:.04em;direction:ltr;text-align:right}
+nav{display:flex;gap:22px;font-weight:700;color:var(--navy2)}
+nav a:hover{color:var(--teal)}
+.btn{display:inline-flex;align-items:center;gap:9px;font-weight:800;border-radius:999px;padding:12px 24px;border:2px solid transparent;transition:.2s;cursor:pointer;font-family:inherit;font-size:1rem}
+.btn-wa{background:#1faa55;color:#fff}
+.btn-wa:hover{background:#178a44;transform:translateY(-1px)}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:var(--navy2)}
+.header-cta{padding:9px 20px}
+.hero{background:
+  linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),
+  linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px),
+  radial-gradient(900px 480px at 85% -10%,rgba(14,124,134,.55),transparent 60%),
+  linear-gradient(160deg,var(--navy) 0%,var(--navy2) 70%,#0a4a55 130%);
+  background-size:44px 44px,44px 44px,auto,auto;color:#fff;overflow:hidden}
+.hero-in{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding-block:64px 72px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(201,162,75,.16);border:1px solid rgba(201,162,75,.5);color:#ecd9a8;font-weight:700;border-radius:999px;padding:5px 16px;font-size:.92rem}
+.hero h1{font-size:clamp(2rem,4.6vw,3.3rem);font-weight:800;margin-block:18px 14px}
+.hero h1 .gold{color:var(--gold)}
+.hero p.lead{font-size:1.14rem;color:#d7e5ea;max-width:34em}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.hero-stats{display:flex;gap:34px;flex-wrap:wrap;margin-top:40px;padding-top:26px;border-top:1px solid rgba(255,255,255,.16)}
+.stat b{display:block;font-family:'Noto Kufi Arabic',sans-serif;font-size:1.5rem;color:#fff}
+.stat span{color:#b9cdd6;font-size:.92rem}
+.hero-art{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.14);border-radius:26px;padding:22px}
+section{padding-block:72px}
+.sec-head{max-width:640px;margin-bottom:42px}
+.sec-head .kicker{color:var(--teal);font-weight:800;letter-spacing:.02em}
+.sec-head h2{font-size:clamp(1.6rem,3.4vw,2.3rem);color:var(--navy);margin-block:8px}
+.sec-head p{color:var(--muted)}
+.grid{display:grid;gap:22px}
+.services{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px;box-shadow:0 6px 20px rgba(11,42,60,.05);transition:.25s}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--gold-soft)}
+.icon{width:58px;height:58px;border-radius:16px;background:var(--teal-soft);display:grid;place-items:center;margin-bottom:18px}
+.card h3{color:var(--navy);font-size:1.22rem;margin-bottom:8px}
+.card p{color:var(--muted)}
+.card .ask{display:inline-flex;gap:6px;margin-top:16px;font-weight:800;color:var(--teal)}
+.card .ask:hover{color:var(--navy)}
+.steps{grid-template-columns:repeat(auto-fit,minmax(220px,1fr));counter-reset:step}
+.step{background:var(--surface);border:1px dashed #cfc6ad;border-radius:var(--radius);padding:28px 24px;position:relative}
+.step::before{counter-increment:step;content:counter(step);position:absolute;top:-16px;inset-inline-start:22px;width:36px;height:36px;border-radius:50%;background:var(--gold);color:#2c2107;font-family:'Noto Kufi Arabic',sans-serif;font-weight:800;display:grid;place-items:center}
+.step h3{color:var(--navy);margin:10px 0 6px}
+.step p{color:var(--muted)}
+.work{background:var(--navy);color:#fff}
+.work .sec-head h2{color:#fff}
+.work .sec-head p{color:#b9cdd6}
+.work-grid{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.work-card{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.13);border-radius:var(--radius);padding:26px}
+.work-card .place{display:inline-block;background:rgba(201,162,75,.18);color:#ecd9a8;border:1px solid rgba(201,162,75,.45);font-weight:700;font-size:.86rem;border-radius:999px;padding:3px 14px;margin-bottom:14px}
+.work-card h3{font-size:1.15rem;margin-bottom:8px}
+.work-card p{color:#c4d6de}
+.note{margin-top:28px;background:rgba(14,124,134,.22);border:1px solid rgba(14,124,134,.55);border-radius:16px;padding:18px 22px;color:#dff0f2}
+.quote-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.quote-box{background:var(--surface);border:1px solid var(--line);border-radius:26px;padding:32px;box-shadow:var(--shadow)}
+.quote-box label{display:block;font-weight:800;color:var(--navy);margin:18px 0 8px}
+.quote-box label:first-child{margin-top:0}
+.quote-box select,.quote-box input{width:100%;font-family:inherit;font-size:1rem;padding:13px 16px;border:1.5px solid var(--line);border-radius:14px;background:#fbfaf7;color:var(--ink)}
+.quote-box select:focus,.quote-box input:focus{outline:2px solid var(--teal);border-color:transparent}
+.quote-box .btn{width:100%;justify-content:center;margin-top:26px}
+.quote-side p{color:var(--muted);margin-bottom:16px}
+.quote-side ul{list-style:none;padding:0;display:grid;gap:12px}
+.quote-side li{display:flex;gap:10px;align-items:flex-start}
+.quote-side li::before{content:"✓";flex:none;width:26px;height:26px;border-radius:50%;background:var(--teal-soft);color:var(--teal);font-weight:800;display:grid;place-items:center;margin-top:3px}
+.faq details{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px 24px;margin-bottom:14px}
+.faq summary{font-weight:800;color:var(--navy);cursor:pointer;font-family:'Noto Kufi Arabic',sans-serif}
+.faq details p{color:var(--muted);margin-top:10px}
+.contact{background:linear-gradient(150deg,var(--navy),#0a4a55);color:#fff;text-align:center}
+.contact h2{font-size:clamp(1.7rem,3.6vw,2.4rem);margin-bottom:12px}
+.contact p{color:#c4d6de;max-width:36em;margin-inline:auto}
+.contact .hero-ctas{justify-content:center}
+.contact-meta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:34px}
+.contact-meta a{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:9px 20px;font-weight:700}
+.contact-meta a:hover{background:rgba(255,255,255,.14)}
+footer{background:#071c29;color:#9db4bf;padding-block:30px;font-size:.94rem}
+.footer-in{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;align-items:center}
+.wa-float{position:fixed;bottom:20px;inset-inline-start:20px;z-index:60;width:60px;height:60px;border-radius:50%;background:#1faa55;display:grid;place-items:center;box-shadow:0 12px 30px rgba(0,0,0,.28)}
+.wa-float:hover{background:#178a44}
+@media(max-width:860px){
+  nav{display:none}
+  .hero-in{grid-template-columns:1fr;padding-block:48px 56px}
+  .hero-art{order:-1;padding:14px}
+  .quote-grid{grid-template-columns:1fr}
+  section{padding-block:54px}
+  .header-cta{padding:8px 16px;font-size:.94rem}
+}
+</style>
+</head>
+<body>
+
+<div class="demo-bar">نسخة تجريبية للعرض — موقع مقترح لأعمال الكنزي للهندسة والإنشاءات</div>
+
+<header>
+  <div class="wrap header-in">
+    <a class="brand" href="#top" aria-label="أعمال الكنزي للهندسة والإنشاءات">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="32" height="32" viewBox="0 0 64 64" fill="none"><path d="M14 54V24l12-8v38M26 54V32l14-8v30M40 54V38l10-5v21" stroke="#c9a24b" stroke-width="4" stroke-linejoin="round"/><path d="M8 54h48" stroke="#0e7c86" stroke-width="4" stroke-linecap="round"/></svg>
+      </span>
+      <span>
+        <span class="brand-name">أعمال الكنزي للهندسة والإنشاءات</span><br>
+        <span class="brand-sub">Alkanzy For Engineering And Construction</span>
+      </span>
+    </a>
+    <nav>
+      <a href="#services">خدماتنا</a>
+      <a href="#steps">كيف نشتغل</a>
+      <a href="#work">أعمالنا</a>
+      <a href="#quote">اطلب تقدير</a>
+      <a href="#faq">أسئلة شائعة</a>
+    </nav>
+    <a class="btn btn-wa header-cta" href="https://wa.me/249993334440?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D9%83%D9%85" target="_blank" rel="noopener">واتساب</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <div class="hero">
+    <div class="wrap hero-in">
+      <div>
+        <span class="eyebrow">مقاولات · تصميم خرط · حساب كميات · استشارات هندسية</span>
+        <h1>من الخرطة الأولى<br>حتى <span class="gold">تسليم المفتاح</span></h1>
+        <p class="lead">أعمال الكنزي للهندسة والإنشاءات ترافق مشروعك في كل مرحلة: تصميم المخططات المعمارية والإنشائية، حساب الكميات بدقة، ثم التنفيذ والمقاولات بمتابعة هندسية.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-wa" href="https://wa.me/249993334440?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%A8%D8%AF%D8%A3%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9%20%D8%A8%D9%86%D8%A7%D8%A1" target="_blank" rel="noopener">ابدأ مشروعك واتساب</a>
+          <a class="btn btn-ghost" href="#services">شوف خدماتنا</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>+33 ألف</b><span>متابع على فيسبوك</span></div>
+          <div class="stat"><b>100%</b><span>نسبة التوصية من العملاء</span></div>
+          <div class="stat"><b>3 مدن</b><span>الخرطوم · ود مدني · سنار</span></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 520 400" fill="none" role="img">
+          <defs>
+            <linearGradient id="b1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#155e75"/><stop offset="1" stop-color="#0b2a3c"/></linearGradient>
+            <linearGradient id="b2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e7c86"/><stop offset="1" stop-color="#0a4a55"/></linearGradient>
+          </defs>
+          <circle cx="430" cy="70" r="34" fill="#c9a24b" opacity=".9"/>
+          <path d="M60 360V150l90-50v260" fill="url(#b1)" stroke="#7fb3c8" stroke-width="2"/>
+          <path d="M150 360V210l110-60v210" fill="url(#b2)" stroke="#9fd3d9" stroke-width="2"/>
+          <path d="M260 360V260l90-45v145" fill="url(#b1)" stroke="#7fb3c8" stroke-width="2"/>
+          <path d="M350 360V300l70-35v95" fill="url(#b2)" stroke="#9fd3d9" stroke-width="2"/>
+          <g fill="#f4d98a">
+            <rect x="82" y="170" width="16" height="20" rx="2"/><rect x="112" y="170" width="16" height="20" rx="2"/>
+            <rect x="82" y="212" width="16" height="20" rx="2"/><rect x="112" y="212" width="16" height="20" rx="2" opacity=".45"/>
+            <rect x="82" y="254" width="16" height="20" rx="2" opacity=".45"/><rect x="112" y="254" width="16" height="20" rx="2"/>
+            <rect x="82" y="296" width="16" height="20" rx="2"/><rect x="112" y="296" width="16" height="20" rx="2"/>
+            <rect x="182" y="232" width="18" height="22" rx="2"/><rect x="216" y="232" width="18" height="22" rx="2" opacity=".45"/>
+            <rect x="182" y="276" width="18" height="22" rx="2" opacity=".45"/><rect x="216" y="276" width="18" height="22" rx="2"/>
+            <rect x="182" y="318" width="18" height="22" rx="2"/><rect x="216" y="318" width="18" height="22" rx="2"/>
+            <rect x="288" y="282" width="15" height="19" rx="2"/><rect x="316" y="282" width="15" height="19" rx="2" opacity=".45"/>
+            <rect x="288" y="318" width="15" height="19" rx="2" opacity=".45"/><rect x="316" y="318" width="15" height="19" rx="2"/>
+          </g>
+          <path d="M105 100V58h150" stroke="#c9a24b" stroke-width="4" stroke-linecap="round"/>
+          <path d="M105 58l-26 42M255 58v44" stroke="#c9a24b" stroke-width="3"/>
+          <rect x="238" y="102" width="34" height="24" rx="3" fill="#c9a24b"/>
+          <path d="M30 360h460" stroke="#c9a24b" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">خدماتنا</span>
+        <h2>كل ما يحتاجه مشروعك تحت سقف واحد</h2>
+        <p>أربع خدمات أساسية منشورة على صفحتنا، من أول خط على الورق إلى آخر صبة في الموقع.</p>
+      </div>
+      <div class="grid services">
+        <article class="card">
+          <div class="icon" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0e7c86" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6M9 11h.01M15 11h.01"/></svg></div>
+          <h3>مقاولات وتنفيذ</h3>
+          <p>تنفيذ الهياكل الخرسانية والمباني بمتابعة هندسية، من الأساسات والأعمدة حتى اكتمال الهيكل.</p>
+          <a class="ask" href="https://wa.me/249993334440?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%84%D8%A7%D8%AA%20%D9%88%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0" target="_blank" rel="noopener">اسأل عن التنفيذ ←</a>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0e7c86" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16M6 20V6a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v14M6 10h12M10 20v-5h4v5M14.5 4l3.5 3.5"/></svg></div>
+          <h3>تصميم خرط</h3>
+          <p>مخططات معمارية وإنشائية كاملة لمشروعك، مصممة حسب مساحة الأرض وعدد الطوابق واحتياج أسرتك.</p>
+          <a class="ask" href="https://wa.me/249993334440?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20%D8%AE%D8%B1%D8%B7%D8%A9" target="_blank" rel="noopener">اسأل عن الخرط ←</a>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0e7c86" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8.5 7.5h7M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 15.5h.01M12 15.5h.01M15.5 15.5h.01"/></svg></div>
+          <h3>حساب كميات</h3>
+          <p>حساب دقيق لكميات المواد والمصنعيات قبل ما تبدأ، عشان تعرف تكلفة مشروعك وتخطط ميزانيتك بثقة.</p>
+          <a class="ask" href="https://wa.me/249993334440?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AD%D8%B3%D8%A7%D8%A8%20%D8%A7%D9%84%D9%83%D9%85%D9%8A%D8%A7%D8%AA" target="_blank" rel="noopener">اسأل عن الكميات ←</a>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0e7c86" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2-5.6A8.5 8.5 0 1 1 21 11.5Z"/><path d="M8.5 10.5h7M8.5 14h4"/></svg></div>
+          <h3>استشارات هندسية</h3>
+          <p>عندك أرض ومحتار تبدأ من وين؟ استشارة هندسية ترتب لك الخطوات والتكاليف قبل أي التزام.</p>
+          <a class="ask" href="https://wa.me/249993334440?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9%20%D9%87%D9%86%D8%AF%D8%B3%D9%8A%D8%A9" target="_blank" rel="noopener">اطلب استشارة ←</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="steps" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">كيف نشتغل</span>
+        <h2>أربع خطوات واضحة من أول رسالة</h2>
+      </div>
+      <div class="grid steps">
+        <div class="step"><h3>تواصل معنا</h3><p>رسالة واتساب واحدة فيها موقع الأرض ومساحتها وشنو عايز تبني.</p></div>
+        <div class="step"><h3>دراسة وتصميم</h3><p>نراجع طلبك ونصمم المخططات المعمارية والإنشائية المناسبة.</p></div>
+        <div class="step"><h3>حساب الكميات</h3><p>كميات المواد والمصنعيات محسوبة قبل التنفيذ، بدون مفاجآت.</p></div>
+        <div class="step"><h3>تنفيذ ومتابعة</h3><p>تنفيذ في الموقع بمتابعة هندسية وتحديثات مصورة لمراحل العمل.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="work" id="work">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker" style="color:#ecd9a8">أعمال منشورة</span>
+        <h2>مشاريع وثّقناها على صفحتنا</h2>
+        <p>نماذج من أعمال التصميم والتنفيذ المنشورة على صفحة أعمال الكنزي في فيسبوك.</p>
+      </div>
+      <div class="grid work-grid">
+        <article class="work-card">
+          <span class="place">الخرطوم</span>
+          <h3>المدينة الخيرية</h3>
+          <p>اكتمال تصميم المخططات المعمارية والإنشائية لموقع المدينة الخيرية بالخرطوم.</p>
+        </article>
+        <article class="work-card">
+          <span class="place">سنار</span>
+          <h3>تصميم مخططات سكنية</h3>
+          <p>اكتمال تصميم المخططات المعمارية والإنشائية لموقع في سنار.</p>
+        </article>
+        <article class="work-card">
+          <span class="place">ود مدني — عووضة</span>
+          <h3>هيكل طابق أرضي</h3>
+          <p>تنفيذ هيكل الطابق الأرضي لموقع في مدني عووضة، مع نشر تكلفة المواد والمصنعيات بشفافية.</p>
+        </article>
+        <article class="work-card">
+          <span class="place">الخرطوم</span>
+          <h3>صب أعمدة طابق أرضي</h3>
+          <p>الانتهاء من صب أعمدة الطابق الأرضي لأحد مواقعنا في الخرطوم.</p>
+        </article>
+      </div>
+      <div class="note">ننشر على صفحتنا تحديثات دورية لتكاليف البناء في السودان، عشان تبني قرارك على أرقام اليوم لا أرقام الأمس. تابع آخر تحديث على <a href="https://www.facebook.com/alkanzy199" target="_blank" rel="noopener" style="font-weight:800;text-decoration:underline">صفحة الفيسبوك</a>.</div>
+    </div>
+  </section>
+
+  <section id="quote">
+    <div class="wrap quote-grid">
+      <div class="quote-side">
+        <div class="sec-head" style="margin-bottom:18px">
+          <span class="kicker">اطلب تقدير مشروعك</span>
+          <h2>املأ ٤ خانات، والرسالة تجهز وحدها</h2>
+        </div>
+        <p>بدل ما تكتب رسالة طويلة، اختر الخدمة والمدينة وعدد الطوابق والمساحة، وحنجهز لك رسالة واتساب جاهزة للإرسال لفريق الكنزي.</p>
+        <ul>
+          <li>رد من الفريق الهندسي نفسه، لا من وسيط</li>
+          <li>حساب كميات قبل التنفيذ عشان تعرف التكلفة</li>
+          <li>تحديثات تكاليف بناء منشورة بشفافية على الصفحة</li>
+        </ul>
+      </div>
+      <form class="quote-box" id="quoteForm">
+        <label for="qService">الخدمة المطلوبة</label>
+        <select id="qService">
+          <option>مقاولات وتنفيذ</option>
+          <option>تصميم خرطة</option>
+          <option>حساب كميات</option>
+          <option>استشارة هندسية</option>
+        </select>
+        <label for="qCity">المدينة</label>
+        <select id="qCity">
+          <option>الخرطوم</option>
+          <option>ود مدني</option>
+          <option>سنار</option>
+          <option>مدينة أخرى</option>
+        </select>
+        <label for="qFloors">عدد الطوابق</label>
+        <select id="qFloors">
+          <option>طابق أرضي فقط</option>
+          <option>أرضي + طابق</option>
+          <option>أرضي + طابقين</option>
+          <option>أكثر من ذلك</option>
+        </select>
+        <label for="qArea">مساحة الأرض (متر مربع) — اختياري</label>
+        <input id="qArea" type="number" min="0" inputmode="numeric" placeholder="مثال: 400">
+        <button class="btn btn-wa" type="submit">أرسل الطلب واتساب</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="faq" id="faq" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">أسئلة شائعة</span>
+        <h2>قبل ما تبدأ مشروعك</h2>
+      </div>
+      <details>
+        <summary>عندي أرض، أبدأ من وين؟</summary>
+        <p>ابدأ برسالة واتساب فيها موقع الأرض ومساحتها وعدد الطوابق اللي تفكر فيها. الفريق يراجع طلبك ويقترح عليك الخطوة الأولى: تصميم خرطة، حساب كميات، أو استشارة.</p>
+      </details>
+      <details>
+        <summary>هل تحسبوا لي تكلفة البناء قبل التنفيذ؟</summary>
+        <p>نعم، حساب الكميات من خدماتنا الأساسية: كميات المواد والمصنعيات محسوبة من المخططات قبل بدء العمل، ونتابع نشر تحديثات تكاليف البناء على صفحتنا لأن الأسعار تتغير.</p>
+      </details>
+      <details>
+        <summary>في أي مدن تشتغلوا؟</summary>
+        <p>أعمالنا المنشورة تشمل مشاريع في الخرطوم وود مدني وسنار. لو مشروعك في مدينة أخرى، اسألنا واتساب ونشوف إمكانية التنفيذ.</p>
+      </details>
+      <details>
+        <summary>هل تصمموا الخرطة وتنفذوها معاً؟</summary>
+        <p>نعم، التصميم والتنفيذ تحت سقف واحد: مخططات معمارية وإنشائية، حساب كميات، ثم مقاولات بمتابعة هندسية، أو أي خدمة منها لوحدها حسب احتياجك.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <h2>جاهز تبني؟ خلينا نتكلم</h2>
+      <p>رسالة واحدة على واتساب تكفي عشان نعرف مشروعك ونقترح عليك أول خطوة.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-wa" href="https://wa.me/249993334440?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%A8%D8%AF%D8%A3%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9%20%D8%A8%D9%86%D8%A7%D8%A1" target="_blank" rel="noopener">واتساب: ‎+249 99 333 4440</a>
+        <a class="btn btn-ghost" href="https://www.facebook.com/alkanzy199" target="_blank" rel="noopener">صفحتنا على فيسبوك</a>
+      </div>
+      <div class="contact-meta">
+        <a href="tel:+249993334440">اتصال: ‎+249 99 333 4440</a>
+        <a href="mailto:glossprint2015@gmail.com">glossprint2015@gmail.com</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap footer-in">
+    <span>أعمال الكنزي للهندسة والإنشاءات — مقاولات، تصميم خرط، حساب كميات، استشارات هندسية</span>
+    <span>نسخة تجريبية للعرض، والبيانات من صفحة النشاط على فيسبوك</span>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/249993334440?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1" target="_blank" rel="noopener" aria-label="تواصل واتساب">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.89.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35ZM12.04 21.79h-.01a9.77 9.77 0 0 1-4.98-1.37l-.36-.21-3.7.97 1-3.61-.24-.37a9.75 9.75 0 1 1 8.29 4.59Zm0-21.56C5.5.23.16 5.57.16 12.11c0 2.1.55 4.14 1.59 5.95L.06 24l6.09-1.6a11.85 11.85 0 0 0 5.89 1.5h.01c6.54 0 11.87-5.33 11.87-11.88 0-3.17-1.24-6.16-3.48-8.4A11.8 11.8 0 0 0 12.04.23Z"/></svg>
+</a>
+
+<script>
+document.getElementById('quoteForm').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var service = document.getElementById('qService').value;
+  var city = document.getElementById('qCity').value;
+  var floors = document.getElementById('qFloors').value;
+  var area = document.getElementById('qArea').value.trim();
+  var msg = 'السلام عليكم، عايز أطلب تقدير مشروع من أعمال الكنزي.\n'
+    + 'الخدمة: ' + service + '\n'
+    + 'المدينة: ' + city + '\n'
+    + 'عدد الطوابق: ' + floors
+    + (area ? '\nمساحة الأرض: ' + area + ' متر مربع' : '');
+  window.open('https://wa.me/249993334440?text=' + encodeURIComponent(msg), '_blank');
+});
+</script>
+</body>
+</html>
